@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/Servicos/">
+    <Project Path="Laboratorio.worker.Services/Laboratorio.worker.Services.csproj" />
+  </Folder>
+</Solution>
